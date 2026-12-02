@@ -10103,9 +10103,162 @@
           }
         ]
       }
+    },
+    "2026-12-02": {
+      "capturedAt": "2026-12-02T11:46:36.551Z",
+      "no1": {
+        "switch1": "LEGO Star Wars:The Skywalker Saga Deluxe Edition",
+        "switch2": "Mario Kart World"
+      },
+      "charts": {
+        "switch1": [
+          {
+            "rank": 1,
+            "title": "LEGO Star Wars:The Skywalker Saga Deluxe Edition",
+            "url": "https://ec.nintendo.com/AU/en/bundles/70070000013577",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/1/1/1106107417908021b735454ab43cb0d034910b3c60f8b1afa58d42e2980fa39e_1786338379.jpg",
+            "image": "data/au/art/lego-star-wars-the-skywalker-saga-deluxe-edition-switch1.jpg"
+          },
+          {
+            "rank": 2,
+            "title": "Hogwarts Legacy: Digital Deluxe Edition",
+            "url": "https://ec.nintendo.com/AU/en/bundles/70070000019472",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/8/d/8d6950111fb9a0ece31708dcd6ac893f93c012bc585a6a09dfd986d56ab483d1_1786354448.jpg",
+            "image": "data/au/art/hogwarts-legacy-digital-deluxe-edition-switch1.jpg"
+          },
+          {
+            "rank": 5,
+            "title": "Metroid Dread",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000042925",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/6/6/665986b16034a7e06a9f68498d34ca468e7c2c3c2c23e649549d1e42d6dee661_1785889649.jpg",
+            "image": "data/au/art/metroid-dread-switch1.jpg"
+          },
+          {
+            "rank": 7,
+            "title": "Disney Dreamlight Valley",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000033557",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/a/2/a217e59ff2d136b1142bcc73e4759f9a9b927c998caadf1fd7ebaa7f60fadae1_1794310036.jpg",
+            "image": "data/au/art/disney-dreamlight-valley-switch1.jpg"
+          },
+          {
+            "rank": 8,
+            "title": "(English) Pokémon FireRed Version",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000118614",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/f/a/fa215e42ab1979155b1b659797005424e2fb5068eab5a35818ccd2e59d891d54_1787803486.jpg",
+            "image": "data/au/art/english-pokemon-firered-version-switch1.jpg"
+          },
+          {
+            "rank": 9,
+            "title": "GT Racing Pro",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000125842",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/0/6/06eed53b35c1e8017a41f2a447fe38fb97a7fd81fd4c8950ea2e96873caccb74_1795086174.jpg",
+            "image": "data/au/art/gt-racing-pro-switch1.jpg"
+          },
+          {
+            "rank": 10,
+            "title": "Donkey Kong Country Returns HD",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000084603",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/0/a/0ae000889c148f17ade71bfbad013eb1de72d14983d4716ca8e467426ea42785_1786055924.jpg",
+            "image": "data/au/art/donkey-kong-country-returns-hd-switch1.jpg"
+          },
+          {
+            "rank": 12,
+            "title": "LEGO Harry Potter Collection",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000013534",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/1/6/16692d987f2984b4b32b81859e1448f3e3abfcf1d8d644c73b74c8921ef32975_1785764186.jpg",
+            "image": "data/au/art/lego-harry-potter-collection-switch1.jpg"
+          },
+          {
+            "rank": 13,
+            "title": "Celeste",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000006441",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/6/9/691ba3e0801180a9864cc8a7694b6f98097f9d9799bc7e3dc6db92f086759252_1785750162.jpg",
+            "image": "data/au/art/celeste-switch1.jpg"
+          },
+          {
+            "rank": 15,
+            "title": "Overcooked! All You Can Eat",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000029236",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/1/6/16af19f777a4f7f935fa0d18ed49f5c32b3571b8a94e8c3af0987e9211526e7e_1785814350.jpg",
+            "image": "data/au/art/overcooked-all-you-can-eat-switch1.jpg"
+          }
+        ],
+        "switch2": [
+          {
+            "rank": 1,
+            "title": "Mario Kart World",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000096802",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/5/e/5e2547f766550ce295528c347b5c200272b5d71bf45a791682c96729051ac3d9_1788929239.jpg",
+            "image": "data/au/art/mario-kart-world-switch2.jpg"
+          },
+          {
+            "rank": 2,
+            "title": "The Legend of Zelda: Ocarina of Time",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000130793",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/8/5/8507e0aad9ed021b24bb3ae45209e71be675557d3579f1577f4127fd965b9dd9_1794835036.jpg",
+            "image": "data/au/art/the-legend-of-zelda-ocarina-of-time-switch2.jpg"
+          },
+          {
+            "rank": 3,
+            "title": "Xenoblade Chronicles 3 – Nintendo Switch 2 Edition Upgrade Pack",
+            "url": "https://ec.nintendo.com/AU/en/aocs/70050000074399",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/f/6/f68dbc003845a73241f6cbbf69ac4bddb954e68d0bff6c308a189866d83565a4_1794822091.jpg",
+            "image": "data/au/art/xenoblade-chronicles-3-nintendo-switch-2-edition-upgrade-pack-switch2.jpg"
+          },
+          {
+            "rank": 4,
+            "title": "Kirby and the Forgotten Land – Nintendo Switch 2 Edition + Star-Crossed World",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000096830",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/0/a/0a06bf277f1eb585fcbb7ddeb4f70014fd1c860d326eb33c8accf4d4827ade72_1795088479.jpg",
+            "image": "data/au/art/kirby-and-the-forgotten-land-nintendo-switch-2-edition-star-crossed-world-switch2.jpg"
+          },
+          {
+            "rank": 5,
+            "title": "Monster Hunter Wilds",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000102603",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/b/1/b13aa9e8d83b6fed7ca32b0289fb35b14a9269c04239490b5a24dfb6493663c0_1793331373.jpg",
+            "image": "data/au/art/monster-hunter-wilds-switch2.jpg"
+          },
+          {
+            "rank": 6,
+            "title": "Hela: of Mice & Magic",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000100022",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/2/9/29fbce2a483eff6f5994cd4b8491ff3e61afc572acd2830f537c1fcaf6f6a579_1796199220.jpg",
+            "image": "data/au/art/hela-of-mice-magic-switch2.jpg"
+          },
+          {
+            "rank": 7,
+            "title": "Kirby and the Forgotten Land – Nintendo Switch 2 Edition + Star-Crossed World Upgrade Pack",
+            "url": "https://ec.nintendo.com/AU/en/aocs/70050000056804",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/0/a/0a06bf277f1eb585fcbb7ddeb4f70014fd1c860d326eb33c8accf4d4827ade72_1796204536.jpg",
+            "image": "data/au/art/kirby-and-the-forgotten-land-nintendo-switch-2-edition-star-crossed-world-upgrad-switch2.jpg"
+          },
+          {
+            "rank": 9,
+            "title": "The Legend of Zelda: Breath of the Wild – Nintendo Switch 2 Edition Upgrade Pack",
+            "url": "https://ec.nintendo.com/AU/en/aocs/70050000056836",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/f/e/feeba23325d25c05a02bfe2f1888077b581abce80cf094d18aa2febd25be100a_1793637086.jpg",
+            "image": "data/au/art/the-legend-of-zelda-breath-of-the-wild-nintendo-switch-2-edition-upgrade-pack-switch2.jpg"
+          },
+          {
+            "rank": 10,
+            "title": "Hogwarts Legacy: Digital Deluxe Edition",
+            "url": "https://ec.nintendo.com/AU/en/bundles/70070000027745",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/1/7/174545ceaee13785f7e73dc9dac60bf7d8e17f510170192a84a9136ae188920d_1786379673.jpg",
+            "image": "data/au/art/hogwarts-legacy-digital-deluxe-edition-switch2.jpg"
+          },
+          {
+            "rank": 11,
+            "title": "The Legend of Zelda: Tears of the Kingdom – Nintendo Switch 2 Edition Upgrade Pack",
+            "url": "https://ec.nintendo.com/AU/en/aocs/70050000056808",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/b/b/bb3b21f6022340a2f1c115399435ba5bae453f8e02da263f110bc874da94bf2b_1793637162.jpg",
+            "image": "data/au/art/the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition-upgrade-pack-switch2.jpg"
+          }
+        ]
+      }
     }
   },
-  "updatedAt": "2026-12-01T03:48:55.815Z",
+  "updatedAt": "2026-12-02T11:46:36.551Z",
   "images": {
     "Minecraft": "data/au/art/minecraft.jpg",
     "(English) Pokémon FireRed Version": "data/au/art/english-pokemon-firered-version.jpg",
@@ -10273,6 +10426,10 @@
     "switch2|Xenoblade Chronicles 3 – Nintendo Switch 2 Edition Upgrade Pack": "data/au/art/xenoblade-chronicles-3-nintendo-switch-2-edition-upgrade-pack-switch2.jpg",
     "switch2|Monster Hunter Wilds": "data/au/art/monster-hunter-wilds-switch2.jpg",
     "switch1|Overcooked! 2 - Gourmet Edition": "data/au/art/overcooked-2-gourmet-edition-switch1.jpg",
-    "switch1|LEGO CITY Undercover": "data/au/art/lego-city-undercover-switch1.jpg"
+    "switch1|LEGO CITY Undercover": "data/au/art/lego-city-undercover-switch1.jpg",
+    "switch1|GT Racing Pro": "data/au/art/gt-racing-pro-switch1.jpg",
+    "switch1|Donkey Kong Country Returns HD": "data/au/art/donkey-kong-country-returns-hd-switch1.jpg",
+    "switch1|Celeste": "data/au/art/celeste-switch1.jpg",
+    "switch2|Hela: of Mice & Magic": "data/au/art/hela-of-mice-magic-switch2.jpg"
   }
 }
