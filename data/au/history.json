@@ -11480,9 +11480,162 @@
           }
         ]
       }
+    },
+    "2026-12-11": {
+      "capturedAt": "2026-12-12T06:31:19.683Z",
+      "no1": {
+        "switch1": "ASTRONEER",
+        "switch2": "Mario Kart World"
+      },
+      "charts": {
+        "switch1": [
+          {
+            "rank": 2,
+            "title": "ASTRONEER",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000037337",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/2/7/27b7c212e9900ebbf3fba4c6cb0d0d137e7d0be05f86ab5a954bb7d161e7fb64_1785867589.jpg",
+            "image": "data/au/art/astroneer-switch1.jpg"
+          },
+          {
+            "rank": 3,
+            "title": "Moving Out",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000020399",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/0/e/0e72c2f444867df808512e5f78d63e219e77a05ac610954c49448797ef786c72_1785788386.jpg",
+            "image": "data/au/art/moving-out-switch1.jpg"
+          },
+          {
+            "rank": 4,
+            "title": "GT Racing Pro",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000125842",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/0/6/06eed53b35c1e8017a41f2a447fe38fb97a7fd81fd4c8950ea2e96873caccb74_1795086174.jpg",
+            "image": "data/au/art/gt-racing-pro-switch1.jpg"
+          },
+          {
+            "rank": 5,
+            "title": "Overcooked! All You Can Eat",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000029236",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/1/6/16af19f777a4f7f935fa0d18ed49f5c32b3571b8a94e8c3af0987e9211526e7e_1785814350.jpg",
+            "image": "data/au/art/overcooked-all-you-can-eat-switch1.jpg"
+          },
+          {
+            "rank": 6,
+            "title": "Phoenix Wright: Ace Attorney Trilogy",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000015844",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/a/4/a4f21c4638201d9b2037c0e3ead4e90a2f64b6f7af5a6909316daad44b3224b7_1785775406.jpg",
+            "image": "data/au/art/phoenix-wright-ace-attorney-trilogy-switch1.jpg"
+          },
+          {
+            "rank": 7,
+            "title": "(English) Pokémon FireRed Version",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000118614",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/f/a/fa215e42ab1979155b1b659797005424e2fb5068eab5a35818ccd2e59d891d54_1787803486.jpg",
+            "image": "data/au/art/english-pokemon-firered-version-switch1.jpg"
+          },
+          {
+            "rank": 8,
+            "title": "Nintendo Switch Sports",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000049932",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/8/3/83488f4ce9ab2ea076406d1b765767bbb81d57a1550d5379f1e1fb341718403a_1785925446.jpg",
+            "image": "data/au/art/nintendo-switch-sports-switch1.jpg"
+          },
+          {
+            "rank": 9,
+            "title": "Mario Kart 8 Deluxe – Booster Course Pass",
+            "url": "https://ec.nintendo.com/AU/en/bundles/70070000013750",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/4/2/42e2b859c33f28f038f655f44adfea836b6e4bbc941ebf23e310523c26585259_1786338347.jpg",
+            "image": "data/au/art/mario-kart-8-deluxe-booster-course-pass-switch1.jpg"
+          },
+          {
+            "rank": 11,
+            "title": "Professor Layton and the New World of Steam",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000136809",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/5/b/5bbbedab2854149b508a98f480e7155239e7464ebadd9c3e2888378ce90a0bd7_1795050112.jpg",
+            "image": "data/au/art/professor-layton-and-the-new-world-of-steam-switch1.jpg"
+          },
+          {
+            "rank": 12,
+            "title": "Gang Beasts",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000033943",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/0/4/04e13ca17a27aad6c8fe171aca4bcd9731cf04121542958fa4d09d2b49c4c154_1790855115.jpg",
+            "image": "data/au/art/gang-beasts-switch1.jpg"
+          }
+        ],
+        "switch2": [
+          {
+            "rank": 1,
+            "title": "Mario Kart World",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000096802",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/5/e/5e2547f766550ce295528c347b5c200272b5d71bf45a791682c96729051ac3d9_1788929239.jpg",
+            "image": "data/au/art/mario-kart-world-switch2.jpg"
+          },
+          {
+            "rank": 2,
+            "title": "Professor Layton and the New World of Steam",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000136814",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/5/b/5bbbedab2854149b508a98f480e7155239e7464ebadd9c3e2888378ce90a0bd7_1795050105.jpg",
+            "image": "data/au/art/professor-layton-and-the-new-world-of-steam-switch2.jpg"
+          },
+          {
+            "rank": 3,
+            "title": "The Legend of Zelda: Ocarina of Time",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000130793",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/8/5/8507e0aad9ed021b24bb3ae45209e71be675557d3579f1577f4127fd965b9dd9_1794835036.jpg",
+            "image": "data/au/art/the-legend-of-zelda-ocarina-of-time-switch2.jpg"
+          },
+          {
+            "rank": 4,
+            "title": "Pokémon Pokopia Expansion Pass",
+            "url": "https://ec.nintendo.com/AU/en/bundles/70070000036751",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/9/8/98f6f05914a2cb7026a8a2815511e060d55133148ec70ed0c1b77cf828a15dee_1796778083.jpg",
+            "image": "data/au/art/pokemon-pokopia-expansion-pass-switch2.jpg"
+          },
+          {
+            "rank": 5,
+            "title": "Coral Island",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000128616",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/0/c/0cc2a124aebdd8784ddf5b07df1134641daa3f9cdc2f9f27fff68f7aaa81c8dc_1795014330.jpg",
+            "image": "data/au/art/coral-island-switch2.jpg"
+          },
+          {
+            "rank": 6,
+            "title": "Nintendo Switch Sports Resort",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000125146",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/1/c/1c311d937802aa93c1f48f9922a58f916eb3ddc9370050b131ec3d2c3d1502ac_1792677271.jpg",
+            "image": "data/au/art/nintendo-switch-sports-resort-switch2.jpg"
+          },
+          {
+            "rank": 7,
+            "title": "Hela: of Mice & Magic",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000100022",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/2/9/29fbce2a483eff6f5994cd4b8491ff3e61afc572acd2830f537c1fcaf6f6a579_1796199220.jpg",
+            "image": "data/au/art/hela-of-mice-magic-switch2.jpg"
+          },
+          {
+            "rank": 8,
+            "title": "Xenoblade Chronicles 3 – Nintendo Switch 2 Edition Upgrade Pack",
+            "url": "https://ec.nintendo.com/AU/en/aocs/70050000074399",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/f/6/f68dbc003845a73241f6cbbf69ac4bddb954e68d0bff6c308a189866d83565a4_1796286810.jpg",
+            "image": "data/au/art/xenoblade-chronicles-3-nintendo-switch-2-edition-upgrade-pack-switch2.jpg"
+          },
+          {
+            "rank": 9,
+            "title": "Minecraft",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000119401",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/a/2/a28a81253e919298beab2295e39a56b7a5140ef15abdb56135655e5c221b2a3a_1796381357.jpg",
+            "image": "data/au/art/minecraft-switch2.jpg"
+          },
+          {
+            "rank": 10,
+            "title": "Riders Republic Premium Edition",
+            "url": "https://ec.nintendo.com/AU/en/bundles/70070000038797",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/f/9/f9bfe7b67e43650aef93d12162ea5f327fcb7f45c95802f4e8ede7619ac9c37e_1796035156.jpg",
+            "image": "data/au/art/riders-republic-premium-edition-switch2.jpg"
+          }
+        ]
+      }
     }
   },
-  "updatedAt": "2026-12-11T06:34:04.279Z",
+  "updatedAt": "2026-12-12T06:31:19.683Z",
   "images": {
     "Minecraft": "data/au/art/minecraft.jpg",
     "(English) Pokémon FireRed Version": "data/au/art/english-pokemon-firered-version.jpg",
@@ -11665,6 +11818,7 @@
     "switch2|Professor Layton and the New World of Steam": "data/au/art/professor-layton-and-the-new-world-of-steam-switch2.jpg",
     "switch1|ASTRONEER": "data/au/art/astroneer-switch1.jpg",
     "switch1|Professor Layton and the New World of Steam": "data/au/art/professor-layton-and-the-new-world-of-steam-switch1.jpg",
-    "switch2|Riders Republic Premium Edition": "data/au/art/riders-republic-premium-edition-switch2.jpg"
+    "switch2|Riders Republic Premium Edition": "data/au/art/riders-republic-premium-edition-switch2.jpg",
+    "switch1|Phoenix Wright: Ace Attorney Trilogy": "data/au/art/phoenix-wright-ace-attorney-trilogy-switch1.jpg"
   }
 }
