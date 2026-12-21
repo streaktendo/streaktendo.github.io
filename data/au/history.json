@@ -12857,9 +12857,162 @@
           }
         ]
       }
+    },
+    "2026-12-21": {
+      "capturedAt": "2026-12-21T21:39:31.103Z",
+      "no1": {
+        "switch1": "Hogwarts Legacy",
+        "switch2": "Mario Kart World"
+      },
+      "charts": {
+        "switch1": [
+          {
+            "rank": 2,
+            "title": "Hogwarts Legacy",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000062277",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/7/2/72ce0a17215521a167c3da579db4cc48a2f7a52eacc81ad985ba20fd6817fdc2_1785990148.jpg",
+            "image": "data/au/art/hogwarts-legacy-switch1.jpg"
+          },
+          {
+            "rank": 3,
+            "title": "Spyro Reignited Trilogy",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000019382",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/4/9/49a855384aa8569dc6b8fe961cb358a7dc161f55204b0b1cfad226a6a0871891_1785783560.jpg",
+            "image": "data/au/art/spyro-reignited-trilogy-switch1.jpg"
+          },
+          {
+            "rank": 4,
+            "title": "LEGO Marvel Super Heroes",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000025460",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/8/a/8a87b6c21c03139337dccc2b7b89c15278c52997e65bdd088e52ba7006d0e3de_1785801774.jpg",
+            "image": "data/au/art/lego-marvel-super-heroes-switch1.jpg"
+          },
+          {
+            "rank": 6,
+            "title": "Hollow Knight",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000003207",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/4/6/4643fb058642335c523910f3a7910575f56372f612f7c0c9a497aaae978d3e51_1785747751.jpg",
+            "image": "data/au/art/hollow-knight-switch1.jpg"
+          },
+          {
+            "rank": 7,
+            "title": "Mario + Rabbids Kingdom Battle",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000000818",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/e/e/ee974a83a1e76b87fe9fcc5b440d68ad1d77b4fc04733b3f67e6293e981b35fb_1785738143.jpg",
+            "image": "data/au/art/mario-rabbids-kingdom-battle-switch1.jpg"
+          },
+          {
+            "rank": 8,
+            "title": "Boomerang Fu",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000021919",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/2/b/2b483f4e9672eabc347b1e154082cd7d65660c05405679ca405b7b7b9b23e60c_1793287756.jpg",
+            "image": "data/au/art/boomerang-fu-switch1.jpg"
+          },
+          {
+            "rank": 9,
+            "title": "Just Dance: Decades of Hits",
+            "url": "https://ec.nintendo.com/AU/en/bundles/70070000037244",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/9/a/9aa9660d0bd0f68a3f24413b5dbdfb0211ff4a28d700c3233ca40e840ac565d6_1791882095.jpg",
+            "image": "data/au/art/just-dance-decades-of-hits-switch1.jpg"
+          },
+          {
+            "rank": 10,
+            "title": "Minecraft",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000000963",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/a/2/a28a81253e919298beab2295e39a56b7a5140ef15abdb56135655e5c221b2a3a_1796379916.jpg",
+            "image": "data/au/art/minecraft-switch1.jpg"
+          },
+          {
+            "rank": 11,
+            "title": "LEGO Star Wars: The Skywalker Saga Galactic Edition",
+            "url": "https://ec.nintendo.com/AU/en/bundles/70070000015283",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/1/2/12bbea537c1da89105a4b0314a3de883244c5b3fcbcd4b868b580eb04aacc5c9_1786341814.jpg",
+            "image": "data/au/art/lego-star-wars-the-skywalker-saga-galactic-edition-switch1.jpg"
+          },
+          {
+            "rank": 12,
+            "title": "Boomerang Fu - Street Food DLC",
+            "url": "https://ec.nintendo.com/AU/en/aocs/70050000081964",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/7/c/7c27d2c5ac63b019a037533c7054d8cadbebc88e29822f06e8101aca5d4c2ca2_1793714509.jpg",
+            "image": "data/au/art/boomerang-fu-street-food-dlc-switch1.jpg"
+          }
+        ],
+        "switch2": [
+          {
+            "rank": 1,
+            "title": "Mario Kart World",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000096802",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/5/e/5e2547f766550ce295528c347b5c200272b5d71bf45a791682c96729051ac3d9_1788929239.jpg",
+            "image": "data/au/art/mario-kart-world-switch2.jpg"
+          },
+          {
+            "rank": 2,
+            "title": "Hollow Knight – Nintendo Switch 2 Edition",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000118322",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/3/9/39a6c2de074a49a3328f0c4912c5a5b3d6ac071518334c8f26d5bf3c1f119513_1786130754.jpg",
+            "image": "data/au/art/hollow-knight-nintendo-switch-2-edition-switch2.jpg"
+          },
+          {
+            "rank": 4,
+            "title": "The Legend of Zelda: Ocarina of Time",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000130793",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/8/5/8507e0aad9ed021b24bb3ae45209e71be675557d3579f1577f4127fd965b9dd9_1794835036.jpg",
+            "image": "data/au/art/the-legend-of-zelda-ocarina-of-time-switch2.jpg"
+          },
+          {
+            "rank": 5,
+            "title": "Minecraft",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000119401",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/a/2/a28a81253e919298beab2295e39a56b7a5140ef15abdb56135655e5c221b2a3a_1796381357.jpg",
+            "image": "data/au/art/minecraft-switch2.jpg"
+          },
+          {
+            "rank": 6,
+            "title": "Nintendo Switch Sports Resort",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000125146",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/1/c/1c311d937802aa93c1f48f9922a58f916eb3ddc9370050b131ec3d2c3d1502ac_1792677271.jpg",
+            "image": "data/au/art/nintendo-switch-sports-resort-switch2.jpg"
+          },
+          {
+            "rank": 7,
+            "title": "FINAL FANTASY VII REMAKE INTERGRADE",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000101699",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/4/e/4e51758a913dd23ce9acec4124ae49ce7a4099ecaf4aae536d8ae5fd6843c3ba_1786098288.jpg",
+            "image": "data/au/art/final-fantasy-vii-remake-intergrade-switch2.jpg"
+          },
+          {
+            "rank": 8,
+            "title": "Hollow Knight: Silksong – Nintendo Switch 2 Edition",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000105850",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/2/1/215ac395d3889a93aa4d30f29f752069f406deac700518acd089d42dd3c2cf57_1786105641.jpg",
+            "image": "data/au/art/hollow-knight-silksong-nintendo-switch-2-edition-switch2.jpg"
+          },
+          {
+            "rank": 9,
+            "title": "KINGDOM HEARTS Collection [I～III]",
+            "url": "https://ec.nintendo.com/AU/en/bundles/70070000036431",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/c/2/c2d3ec51b82dccb275e9031c449e7fc1819fd380769159ace26e02431169b689_1786404057.jpg",
+            "image": "data/au/art/kingdom-hearts-collection-i-iii-switch2.jpg"
+          },
+          {
+            "rank": 10,
+            "title": "FINAL FANTASY VII REBIRTH",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000112478",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/1/d/1d398651099000ad96b0004c737eee678c185884856a670ba086512f47b4048f_1786120459.jpg",
+            "image": "data/au/art/final-fantasy-vii-rebirth-switch2.jpg"
+          },
+          {
+            "rank": 11,
+            "title": "Hogwarts Legacy",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000095418",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/f/0/f0354775ff98c5321fb6cab8e35c721118fa2f7eab7197b85d526c1e921c275e_1790151788.jpg",
+            "image": "data/au/art/hogwarts-legacy-switch2.jpg"
+          }
+        ]
+      }
     }
   },
-  "updatedAt": "2026-12-20T17:43:36.304Z",
+  "updatedAt": "2026-12-21T21:39:31.103Z",
   "images": {
     "Minecraft": "data/au/art/minecraft.jpg",
     "(English) Pokémon FireRed Version": "data/au/art/english-pokemon-firered-version.jpg",
