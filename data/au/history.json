@@ -13469,9 +13469,162 @@
           }
         ]
       }
+    },
+    "2026-12-25": {
+      "capturedAt": "2026-12-25T19:18:01.766Z",
+      "no1": {
+        "switch1": "Just Dance: Decades of Hits",
+        "switch2": "Mario Kart World"
+      },
+      "charts": {
+        "switch1": [
+          {
+            "rank": 1,
+            "title": "Just Dance: Decades of Hits",
+            "url": "https://ec.nintendo.com/AU/en/bundles/70070000037244",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/9/a/9aa9660d0bd0f68a3f24413b5dbdfb0211ff4a28d700c3233ca40e840ac565d6_1791882095.jpg",
+            "image": "data/au/art/just-dance-decades-of-hits-switch1.jpg"
+          },
+          {
+            "rank": 2,
+            "title": "Hogwarts Legacy",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000062277",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/7/2/72ce0a17215521a167c3da579db4cc48a2f7a52eacc81ad985ba20fd6817fdc2_1785990148.jpg",
+            "image": "data/au/art/hogwarts-legacy-switch1.jpg"
+          },
+          {
+            "rank": 4,
+            "title": "Minecraft",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000000963",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/a/2/a28a81253e919298beab2295e39a56b7a5140ef15abdb56135655e5c221b2a3a_1796379916.jpg",
+            "image": "data/au/art/minecraft-switch1.jpg"
+          },
+          {
+            "rank": 5,
+            "title": "Spyro Reignited Trilogy",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000019382",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/4/9/49a855384aa8569dc6b8fe961cb358a7dc161f55204b0b1cfad226a6a0871891_1785783560.jpg",
+            "image": "data/au/art/spyro-reignited-trilogy-switch1.jpg"
+          },
+          {
+            "rank": 6,
+            "title": "LEGO Marvel Super Heroes",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000025460",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/8/a/8a87b6c21c03139337dccc2b7b89c15278c52997e65bdd088e52ba7006d0e3de_1785801774.jpg",
+            "image": "data/au/art/lego-marvel-super-heroes-switch1.jpg"
+          },
+          {
+            "rank": 7,
+            "title": "Mario Kart 8 Deluxe",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000000126",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/c/6/c6746200f54a1b6f2626f0ccf911d94a57f98bfc1d06b158b59c32d8e13df9b2_1788350796.jpg",
+            "image": "data/au/art/mario-kart-8-deluxe-switch1.jpg"
+          },
+          {
+            "rank": 8,
+            "title": "LEGO Jurassic World",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000021758",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/c/f/cfa88477d217957b412f6a8f0fa170f3693167fa35e864ce8066109b54b23d48_1785790324.jpg",
+            "image": "data/au/art/lego-jurassic-world-switch1.jpg"
+          },
+          {
+            "rank": 9,
+            "title": "Just Dance 2026 Edition",
+            "url": "https://ec.nintendo.com/AU/en/bundles/70070000028982",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/9/3/93dc6060a9dd96800995c66d7cc2bcb01949065ee12e7b49092544eda967f938_1786383516.jpg",
+            "image": "data/au/art/just-dance-2026-edition-switch1.jpg"
+          },
+          {
+            "rank": 10,
+            "title": "Nintendo Switch Sports",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000049932",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/8/3/83488f4ce9ab2ea076406d1b765767bbb81d57a1550d5379f1e1fb341718403a_1785925446.jpg",
+            "image": "data/au/art/nintendo-switch-sports-switch1.jpg"
+          },
+          {
+            "rank": 11,
+            "title": "LEGO Star Wars: The Skywalker Saga",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000049041",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/e/5/e52844f237f452c187db5daec14c3300f45d7be100c1dcff88c7188c8b9b48a9_1785924152.jpg",
+            "image": "data/au/art/lego-star-wars-the-skywalker-saga-switch1.jpg"
+          }
+        ],
+        "switch2": [
+          {
+            "rank": 1,
+            "title": "Mario Kart World",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000096802",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/5/e/5e2547f766550ce295528c347b5c200272b5d71bf45a791682c96729051ac3d9_1788929239.jpg",
+            "image": "data/au/art/mario-kart-world-switch2.jpg"
+          },
+          {
+            "rank": 2,
+            "title": "Just Dance: Decades of Hits - Nintendo Switch 2 Edition",
+            "url": "https://ec.nintendo.com/AU/en/bundles/70070000039425",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/2/9/292b73ae58b92d560a2e7288f65d6b9ea5b1182caad034a8a3e3deffe2dfcd8d_1793696511.jpg",
+            "image": "data/au/art/just-dance-decades-of-hits-nintendo-switch-2-edition-switch2.jpg"
+          },
+          {
+            "rank": 3,
+            "title": "The Legend of Zelda: Ocarina of Time",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000130793",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/8/5/8507e0aad9ed021b24bb3ae45209e71be675557d3579f1577f4127fd965b9dd9_1794835036.jpg",
+            "image": "data/au/art/the-legend-of-zelda-ocarina-of-time-switch2.jpg"
+          },
+          {
+            "rank": 4,
+            "title": "Nintendo Switch Sports Resort",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000125146",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/1/c/1c311d937802aa93c1f48f9922a58f916eb3ddc9370050b131ec3d2c3d1502ac_1792677271.jpg",
+            "image": "data/au/art/nintendo-switch-sports-resort-switch2.jpg"
+          },
+          {
+            "rank": 5,
+            "title": "Minecraft",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000119401",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/a/2/a28a81253e919298beab2295e39a56b7a5140ef15abdb56135655e5c221b2a3a_1796381357.jpg",
+            "image": "data/au/art/minecraft-switch2.jpg"
+          },
+          {
+            "rank": 7,
+            "title": "STAGE TOUR",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000118995",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/2/b/2b2298f3a33b1f8827cd9b11317dd0383e408c75dcf05a61d2e374c021151fbb_1796878883.jpg",
+            "image": "data/au/art/stage-tour-switch2.jpg"
+          },
+          {
+            "rank": 8,
+            "title": "Hollow Knight – Nintendo Switch 2 Edition",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000118322",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/3/9/39a6c2de074a49a3328f0c4912c5a5b3d6ac071518334c8f26d5bf3c1f119513_1786130754.jpg",
+            "image": "data/au/art/hollow-knight-nintendo-switch-2-edition-switch2.jpg"
+          },
+          {
+            "rank": 9,
+            "title": "Pokémon Pokopia Expansion Pass",
+            "url": "https://ec.nintendo.com/AU/en/bundles/70070000036751",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/9/8/98f6f05914a2cb7026a8a2815511e060d55133148ec70ed0c1b77cf828a15dee_1796778083.jpg",
+            "image": "data/au/art/pokemon-pokopia-expansion-pass-switch2.jpg"
+          },
+          {
+            "rank": 11,
+            "title": "Hogwarts Legacy",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000095418",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/f/0/f0354775ff98c5321fb6cab8e35c721118fa2f7eab7197b85d526c1e921c275e_1790151788.jpg",
+            "image": "data/au/art/hogwarts-legacy-switch2.jpg"
+          },
+          {
+            "rank": 12,
+            "title": "FINAL FANTASY VII REMAKE INTERGRADE",
+            "url": "https://ec.nintendo.com/AU/en/titles/70010000101699",
+            "imageUrl": "https://store.nintendo.com.au/media/catalog/product/cache/55351146f864384e20b16a2043f3a323/4/e/4e51758a913dd23ce9acec4124ae49ce7a4099ecaf4aae536d8ae5fd6843c3ba_1786098288.jpg",
+            "image": "data/au/art/final-fantasy-vii-remake-intergrade-switch2.jpg"
+          }
+        ]
+      }
     }
   },
-  "updatedAt": "2026-12-24T19:30:14.260Z",
+  "updatedAt": "2026-12-25T19:18:01.766Z",
   "images": {
     "Minecraft": "data/au/art/minecraft.jpg",
     "(English) Pokémon FireRed Version": "data/au/art/english-pokemon-firered-version.jpg",
@@ -13664,6 +13817,8 @@
     "switch2|Hollow Knight: Silksong – Nintendo Switch 2 Edition": "data/au/art/hollow-knight-silksong-nintendo-switch-2-edition-switch2.jpg",
     "switch1|Mario + Rabbids Kingdom Battle": "data/au/art/mario-rabbids-kingdom-battle-switch1.jpg",
     "switch1|Portal: Companion Collection": "data/au/art/portal-companion-collection-switch1.jpg",
-    "switch2|Just Dance: Decades of Hits - Nintendo Switch 2 Edition": "data/au/art/just-dance-decades-of-hits-nintendo-switch-2-edition-switch2.jpg"
+    "switch2|Just Dance: Decades of Hits - Nintendo Switch 2 Edition": "data/au/art/just-dance-decades-of-hits-nintendo-switch-2-edition-switch2.jpg",
+    "switch1|Mario Kart 8 Deluxe": "data/au/art/mario-kart-8-deluxe-switch1.jpg",
+    "switch1|Just Dance 2026 Edition": "data/au/art/just-dance-2026-edition-switch1.jpg"
   }
 }
