@@ -8323,6 +8323,120 @@
           }
         ]
       }
+    },
+    "2026-12-26": {
+      "capturedAt": "2026-12-26T06:54:37Z",
+      "method": "app",
+      "no1": {
+        "switch2": "The Legend of Zelda: Ocarina of Time",
+        "switch1": "Super Smash Bros. Ultimate"
+      },
+      "charts": {
+        "switch2": [
+          {
+            "rank": 1,
+            "title": "The Legend of Zelda: Ocarina of Time",
+            "image": "data/us/art/the-legend-of-zelda-ocarina-of-time.jpg"
+          },
+          {
+            "rank": 2,
+            "title": "Nintendo Switch Sports Resort",
+            "image": "data/us/art/nintendo-switch-sports-resort.jpg"
+          },
+          {
+            "rank": 3,
+            "title": "Mario Kart World",
+            "image": "data/us/art/mario-kart-world.jpg"
+          },
+          {
+            "rank": 4,
+            "title": "Pokémon Pokopia",
+            "image": "data/us/art/pokemon-pokopia.jpg"
+          },
+          {
+            "rank": 5,
+            "title": "Minecraft",
+            "image": "data/us/art/minecraft.jpg"
+          },
+          {
+            "rank": 6,
+            "title": "KINGDOM HEARTS Collection [I～III]",
+            "image": "data/us/art/kingdom-hearts-collection-i-iii.jpg"
+          },
+          {
+            "rank": 7,
+            "title": "Donkey Kong Bananza",
+            "image": "data/us/art/donkey-kong-bananza.jpg"
+          },
+          {
+            "rank": 8,
+            "title": "Call of Duty: Modern Warfare 4 - Standard Edition",
+            "image": "data/us/art/call-of-duty-modern-warfare-4-standard-edition.jpg"
+          },
+          {
+            "rank": 9,
+            "title": "Super Mario Party Jamboree – Nintendo Switch 2 Edition + Jamboree TV",
+            "image": "data/us/art/super-mario-party-jamboree-nintendo-switch-2-edition-jamboree-tv.jpg"
+          },
+          {
+            "rank": 10,
+            "title": "EA SPORTS Madden NFL 27 Deluxe Edition",
+            "image": "data/us/art/ea-sports-madden-nfl-27-deluxe-edition.jpg"
+          }
+        ],
+        "switch1": [
+          {
+            "rank": 1,
+            "title": "Super Smash Bros. Ultimate",
+            "image": "data/us/art/super-smash-bros-ultimate-switch1.jpg"
+          },
+          {
+            "rank": 2,
+            "title": "Mario Kart 8 Deluxe",
+            "image": "data/us/art/mario-kart-8-deluxe-switch1.jpg"
+          },
+          {
+            "rank": 3,
+            "title": "Tomodachi Life: Living the Dream",
+            "image": "data/us/art/tomodachi-life-living-the-dream-switch1.jpg"
+          },
+          {
+            "rank": 4,
+            "title": "Minecraft",
+            "image": "data/us/art/minecraft-switch1.jpg"
+          },
+          {
+            "rank": 5,
+            "title": "Super Mario Party Jamboree",
+            "image": "data/us/art/super-mario-party-jamboree-switch1.jpg"
+          },
+          {
+            "rank": 6,
+            "title": "Nintendo Switch Sports",
+            "image": "data/us/art/nintendo-switch-sports-switch1.jpg"
+          },
+          {
+            "rank": 7,
+            "title": "Super Mario Bros. Wonder",
+            "image": "data/us/art/super-mario-bros-wonder-switch1.jpg"
+          },
+          {
+            "rank": 8,
+            "title": "Animal Crossing: New Horizons",
+            "image": "data/us/art/animal-crossing-new-horizons-switch1.jpg"
+          },
+          {
+            "rank": 9,
+            "title": "Super Mario Odyssey",
+            "image": "data/us/art/super-mario-odyssey-switch1.jpg"
+          },
+          {
+            "rank": 10,
+            "title": "The Legend of Zelda: Breath of the Wild",
+            "image": "data/us/art/the-legend-of-zelda-breath-of-the-wild-switch1.jpg"
+          }
+        ]
+      }
     }
   },
   "images": {
@@ -8451,7 +8565,9 @@
     "switch1|Spyro Reignited Trilogy": "data/us/art/spyro-reignited-trilogy-switch1.jpg",
     "switch2|Red Dead Redemption: Nintendo Switch 2 Edition": "data/us/art/red-dead-redemption-nintendo-switch-2-edition.jpg",
     "switch1|Red Dead Redemption": "data/us/art/red-dead-redemption-switch1.jpg",
-    "switch2|Super Mario Party Jamboree – Nintendo Switch 2 Edition + Jamboree TV": "data/us/art/super-mario-party-jamboree-nintendo-switch-2-edition-jamboree-tv.jpg"
+    "switch2|Super Mario Party Jamboree – Nintendo Switch 2 Edition + Jamboree TV": "data/us/art/super-mario-party-jamboree-nintendo-switch-2-edition-jamboree-tv.jpg",
+    "switch2|EA SPORTS Madden NFL 27 Deluxe Edition": "data/us/art/ea-sports-madden-nfl-27-deluxe-edition.jpg",
+    "switch1|Super Mario Odyssey": "data/us/art/super-mario-odyssey-switch1.jpg"
   },
-  "updatedAt": "2026-12-25T06:47:40Z"
+  "updatedAt": "2026-12-26T06:54:37Z"
 }
